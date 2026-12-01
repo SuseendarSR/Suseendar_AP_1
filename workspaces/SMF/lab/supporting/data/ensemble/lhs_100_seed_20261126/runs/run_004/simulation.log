@@ -1,0 +1,330 @@
+
+------------------------------------------------------------------------
+
+		 tRIBS Distributed Hydrologic Model
+		 TIN-based Real-time Integrated Basin Simulator 
+
+------------------------------------------------------------------------
+
+
+tRIBS Version 6.0.0, Summer 2026  [build 52f2dd0]
+
+
+
+Part 1: Read Input Parameters from '/workspaces/Suseendar_AP_1/workspaces/SMF/lab/supporting/data/ensemble/lhs_100_seed_20261126/runs/run_004/SMF.in'
+---------------------------------------------------
+Parameter =   OPTGROUNDWATER			1
+Parameter =   OPTSPATIAL			0
+Parameter =   STARTDATE			07/01/2014/00/00
+Parameter =   RUNTIME			2952
+Parameter =   TIMESTEP			3.75
+Parameter =   GWSTEP			30
+Parameter =   METSTEP			60
+Parameter =   RAININTRVL			0.25
+Parameter =   OPINTRVL			1
+Parameter =   SPOPINTRVL			8760
+Parameter =   INTSTORMMAX			50
+Parameter =   TLINKE			2.5
+Parameter =   BASEFLOW			0.2
+Parameter =   KINEMVELCOEF			2.06987
+Parameter =   FLOWEXP			0.705205
+Parameter =   CHANNELROUGHNESS			0.02563
+Parameter =   CHANNELWIDTHCOEFF			2.5
+Parameter =   CHANNELWIDTHEXPNT			0.54
+Parameter =   CHANNELWIDTHFILE			
+Parameter =   WIDTHINTERPOLATION			0
+Parameter =   OPTEVAPOTRANS			1
+Parameter =   OPTINTERCEPT			1
+Parameter =   GFLUXOPTION			2
+Parameter =   OPTSNOW			0
+Parameter =   OPTRADSHELT			0
+Parameter =   OPTMESHINPUT			1
+Parameter =   RAINSOURCE			1
+Parameter =   METDATAOPTION			1
+Parameter =   OPTLANDUSE			0
+Parameter =   OPTBEDROCK			1
+Parameter =   OPTRESERVOIR			0
+Parameter =   OPTSOILTYPE			0
+Parameter =   INPUTDATAFILE			data/model/mesh/SMF_mesh
+Parameter =   SOILTABLENAME			/workspaces/Suseendar_AP_1/workspaces/SMF/lab/supporting/data/ensemble/lhs_100_seed_20261126/runs/run_004/soils.sdt
+Parameter =   SOILMAPNAME			data/model/soil/ADOT_SoilTypes.asc
+Parameter =   LANDTABLENAME			data/model/land/land_use_params.ldt
+Parameter =   LANDMAPNAME			data/model/land/LandUse.asc
+Parameter =   GWATERFILE			data/model/soil/InitGW_0.asc
+Parameter =   OPTRADSHELT			0
+Parameter =   RAINFILE			/workspaces/Suseendar_AP_1/workspaces/SMF/init_data/met/rain/RH
+Parameter =   RAINEXTENSION			asc
+Parameter =   RAINDISTRIBUTION			0
+Parameter =   BEDROCKFILE			data/model/soil/BR_Depth.asc
+Parameter =   HYDROMETSTATIONS			../init_data/met/Master_Met.sdf
+Parameter =   CENTROIDLAT			33.3273
+Parameter =   CENTROIDLONG			-112.113
+Parameter =   UTCOFFSET			-7
+Parameter =   TEMPLAPSE			-0.0065
+Parameter =   PRECLAPSE			0
+Parameter =   HILLALBOPT			0
+Parameter =   OUTFILENAME			/workspaces/Suseendar_AP_1/workspaces/SMF/lab/supporting/data/ensemble/lhs_100_seed_20261126/runs/run_004/outputs/SMF
+Parameter =   NODEOUTPUTLIST			
+Parameter =   HYDRONODELIST			
+Parameter =   OUTLETNODELIST			data/model/qnodes.dat
+Parameter =   RESTARTMODE			0
+Parameter =   PARALLELMODE			0
+
+Input File Keywords Checked...
+
+Start TIME: 	YEAR	MONTH	DAY	HOUR	MINUTE
+		2014	7	1	0	0
+
+Total TIME:	 2952 hours
+
+End TIME: 	YEAR	MONTH	DAY	HOUR	MINUTE
+		2014	11	1	0	0
+
+Output INTERVAL: 			1 hours
+
+Spatial Output INTERVAL: 		8760 hours
+Rainfall Input TIME STEP: 		0.25 hours
+Meteorological Input TIME STEP: 	1 hours
+Unsaturated zone TIME STEP: 		3.75 minutes
+Saturated Zone TIME STEP: 		30 minutes
+
+
+Part 2: Creating Mesh from Existing Mesh (Option 1)
+---------------------------------------------------
+
+Creating tListInputData for reading in existing mesh...
+
+Reading in existing mesh files...
+'data/model/mesh/SMF_mesh.nodes'
+'data/model/mesh/SMF_mesh.edges'
+'data/model/mesh/SMF_mesh.tri'
+'data/model/mesh/SMF_mesh.z'
+
+Creating node list...
+
+Creating edge list...
+
+Setting up spoke lists...
+
+Setting up CCW edges...
+
+Setting up triangle connectivity...
+
+Testing Mesh...
+
+MakeMeshFromInputData Successful Using Option 1
+
+
+Part 3: Creating Stream Network from Mesh 
+---------------------------------------------
+
+Calculating slopes...
+
+Initializing flow directions...
+
+Computing flow directions...
+
+Correcting sinks...
+
+Sorting nodes by network order...
+
+Renumbering nodes, edges, triangles...
+
+Setting basin outlet and stream reaches...
+
+Basin outlet node determined...
+
+Connect stream nodes by weighted short path...
+
+Sorting stream nodes completed...
+
+Outlet contributing area:	5.472816 km^2
+
+Derived stream reaches...
+
+Initialize flow paths and travel times...
+
+
+Flow Characteristics: 
+
+The  Total  Basin  Area is   	5472816.019774 M^2
+Maximum hillslope path: 	654.008288 meters
+Maximum stream path: 		5170.694753 meters
+
+
+Checking drainage widths...
+tFlowNet: Checking Voronoi drainage widths...
+
+Set reach numbers...
+Hydrograph array size: 		2953
+
+Flow Output Files:
+
+Hydrograph File Name: 		'/workspaces/Suseendar_AP_1/workspaces/SMF/lab/supporting/data/ensemble/lhs_100_seed_20261126/runs/run_004/outputs/SMF'
+Hydrograph Outlet Name: 		                                                                                                                   SMF
+Hydrograph File Extension: 	mrf
+
+Channel Characteristics:
+
+Kinematic velocity coefficient: 2.069873
+Roughness coefficient: 		0.025630
+Transmission loss option: 	1
+Channel conductivity: 		291.074311 mm/hr
+Channel width: 			Variable
+
+Channel widths determined from geomorphic relations...
+Parameter =   OPTRESERVOIR			0.000000
+Parameter =   TIMESTEP			3.750000
+Parameter =   RUNTIME			2952.000000
+
+
+Part 4: Creating Resampling Object
+--------------------------------------
+
+tResample: Making boundary polygons...
+
+
+Total Number of Nodes: 		2623
+
+tResample: Making interior polygons...
+
+
+Part 4a: Creating Sheltering Object for DEM Input
+----------------------------------------------------
+
+tResample: Making boundary polygons...
+
+
+Total Number of Nodes: 		2623
+
+tResample: Making interior polygons...
+
+
+Part 5: Creating Output Files from '/workspaces/Suseendar_AP_1/workspaces/SMF/lab/supporting/data/ensemble/lhs_100_seed_20261126/runs/run_004/SMF.in'
+------------------------------------------
+
+Output Files:
+
+
+File  not found...
+	Attention: The specified file with node IDs does not exist.
+		   No node output will be written.
+
+
+
+Part 6: Creating Hydrologic System
+--------------------------------------
+
+Resampling soil and land use grids...
+
+Hydrologic Options: 
+
+Evapotranspiration Option: 	1
+Interception Option: 		1
+Ground Heat Flux Option: 	2
+Bedrock Depth Option: 		1
+
+Resampling groundwater table grid...
+
+Resampling depth to bedrock grid...
+
+HydroNodeList File  not found.
+	Warning: The file with hydro node IDs does not exist. No output will be written.
+
+Creating Rainfall Setup...
+Rainfall Source: 		Gridded Rainfall [mm/hr]
+Rainfall Input Path: 		'/workspaces/Suseendar_AP_1/workspaces/SMF/init_data/met/rain/RH'
+Rainfall File Extension: 	asc
+
+Creating EvapoTranspiration Setup...
+
+Stomatal resistance: no RSPARAMFILE specified; using default diurnal scaling.
+
+Creating Interception Setup...
+
+Initializing SnowPack setup... 
+
+Creating Restart setup...
+
+
+Part 7: Creating and Initializing Simulation
+------------------------------------------------
+
+
+tOutput Characteristics:
+
+Number of nodes: 		2623
+Number of edges: 		15394
+Number of triangles: 		5075
+Number of active nodes: 	2454
+Number of active edges: 	14034
+
+Reading HydroMeteorological Station File '../init_data/met/Master_Met.sdf'...
+
+Reading HydroMeteorological Data File '../init_data/met/FCDMC_2014_2015_tRIBS.mdf'...
+
+Using ID Land-Use Map (OPTLANDUSE: 0)
+
+
+Part 8: Hydrologic Simulation Loop
+--------------------------------------
+
+Hydrologic Simulation begins...
+
+
+	Initial Estimates
+-----------------------------------
+ tRIBS Water Balance Calculations
+
+ Basin Rainfall = 0.000000 (m3)
+ Basin Evaporation = 158.579095 (m3)
+ Basin Runoff = 0.000000 (m3)
+ Basin Canopy Storage = 0.000000 (m3)
+ Basin Unsaturated Zone Storage = 674.155420 (m3)
+ Basin Saturated Zone Storage = 4.327287 (m3)
+-----------------------------------
+
+
+
+Creating Hydrograph Output: '/workspaces/Suseendar_AP_1/workspaces/SMF/lab/supporting/data/ensemble/lhs_100_seed_20261126/runs/run_004/outputs/SMF2952_00.mrf'
+Creating Runoff Type Output: '/workspaces/Suseendar_AP_1/workspaces/SMF/lab/supporting/data/ensemble/lhs_100_seed_20261126/runs/run_004/outputs/SMF2952_00.rft'
+
+	HOUR = 2952	MINUTE = 0
+
+Simulation completed...
+
+
+
+Part 9: Deleting Objects and Exiting Program
+------------------------------------------------
+
+Simulator Object has been destroyed...
+tSnowPack Object has been destroyed...
+tEvapoTrans Object has been destroyed...
+tIntercept Object has been destroyed...
+tEvapoTrans Object has been destroyed...
+tRainfall Object has been destroyed...
+tHydroModel Object has been destroyed...
+tWaterBalance Object has been destroyed...
+tCOutput Object has been destroyed...
+tOutput Object has been destroyed...
+tShelter Object Destroyed...
+tResample Object has been destroyed...
+tResample Object has been destroyed...
+tKinemat Object has been destroyed...
+tPreProcess Object has been destroyed...
+tFlowResults Object has been destroyed...
+tFlowNet Object has been destroyed...
+tMesh Object has been destroyed...
+tPreProcess Object has been destroyed...
+tInputFile Object has been destroyed...
+SimulationControl Object has been destroyed...
+
+------------------------------------------------------------------------
+
+		 tRIBS Distributed Hydrologic Model
+		 TIN-based Real-time Integrated Basin Simulator
+		 Ralph M. Parsons Laboratory
+		 Massachusetts Institute of Technology 
+
+------------------------------------------------------------------------

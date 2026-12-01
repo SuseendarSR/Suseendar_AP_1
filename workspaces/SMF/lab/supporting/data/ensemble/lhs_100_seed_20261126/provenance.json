@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-11-26T03:46:31.324392+00:00",
+  "seed": 20261126,
+  "sample_count": 100,
+  "dimension_count": 19,
+  "sampler": "scipy.stats.qmc.LatinHypercube(scramble=True)",
+  "parameter_file": "/workspaces/Suseendar_AP_1/workspaces/SMF/lab/supporting/data/ensemble/tRIBS_Parameters.csv",
+  "parameter_file_sha256": "6659d863d9291efbd1a7d68580c3e4ec55f4a4a71d69099070f2202d0357c1db",
+  "base_input": "/workspaces/Suseendar_AP_1/workspaces/SMF/lab/SMF.in",
+  "base_input_sha256": "ebeede5a69b8f1987fb8b3eda4565117993eafc54489c67f9a018ad2ddfa1d23",
+  "base_soil": "/workspaces/Suseendar_AP_1/workspaces/SMF/lab/data/model/soil/soils.sdt",
+  "base_soil_sha256": "cffa70945ac94b8da0f5f73ae6c48ccaa8a989890778a21580a48e68f154dcfc",
+  "spatial_output_disabled_in_ensemble_copies": true,
+  "node_pixel_diagnostics_disabled_in_ensemble_copies": true
+}

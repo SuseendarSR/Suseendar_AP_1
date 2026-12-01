@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-11-26T23:23:12.882516+00:00",
+  "best_multi_event_run": "run_026",
+  "multi_event_score": 0.8225,
+  "completed_runs": 100,
+  "pareto_runs": [
+    "run_078",
+    "run_003",
+    "run_026",
+    "run_046",
+    "run_065",
+    "run_097",
+    "run_060",
+    "run_038",
+    "run_024",
+    "run_042"
+  ],
+  "figures": [
+    "fig01_event_hydrographs.png",
+    "fig02_cross_event_tradeoff.png",
+    "fig03_sensitivity_heatmap.png",
+    "fig04_prcc_multi_event_score.png",
+    "fig05_best_parameter_profile.png",
+    "fig06_metric_distributions.png"
+  ],
+  "tables": [
+    "best_parameter_profile.csv",
+    "kge_pareto_front.csv",
+    "metric_summary_statistics.csv",
+    "ranked_runs.csv",
+    "reference_metrics.csv",
+    "sensitivity_prcc.csv",
+    "sensitivity_spearman.csv",
+    "top_10_runs.csv"
+  ]
+}

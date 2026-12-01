@@ -1,0 +1,11 @@
+{
+  "run_id": "run_098",
+  "status": "complete",
+  "return_code": 0,
+  "elapsed_seconds": 343.855,
+  "qout_rows": 47232,
+  "qout_last_time_hr": 2952.0,
+  "finished_utc": "2026-11-26T23:07:37.539554+00:00",
+  "resumed_existing_result": false,
+  "error": ""
+}
